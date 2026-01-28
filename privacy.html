@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - AMRAPP</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0A0E27;
+            color: #e0e0e0;
+            line-height: 1.7;
+            padding: 2rem;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #1A1F3A;
+        }
+        h1 {
+            font-size: 2.5rem;
+            color: #FFA535;
+            margin-bottom: 0.5rem;
+        }
+        .date {
+            color: #888;
+            font-size: 0.9rem;
+        }
+        h2 {
+            color: #FFA535;
+            margin: 2rem 0 1rem;
+            font-size: 1.5rem;
+        }
+        h3 {
+            color: #00D9FF;
+            margin: 1.5rem 0 0.75rem;
+            font-size: 1.1rem;
+        }
+        p { margin-bottom: 1rem; }
+        ul, ol {
+            margin: 1rem 0 1rem 2rem;
+        }
+        li { margin-bottom: 0.5rem; }
+        strong { color: #fff; }
+        .highlight {
+            background: #1A1F3A;
+            padding: 1rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            border-left: 4px solid #FFA535;
+        }
+        .no-collect {
+            color: #ff6b6b;
+        }
+        .yes-collect {
+            color: #51cf66;
+        }
+        a {
+            color: #FFA535;
+            text-decoration: none;
+        }
+        a:hover { text-decoration: underline; }
+        .back {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: #888;
+        }
+        footer {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #1A1F3A;
+            text-align: center;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back">&larr; Back to AMRAPP</a>
+
+        <header>
+            <h1>Privacy Policy</h1>
+            <p class="date">Effective Date: January 21, 2026 | Last Updated: January 21, 2026</p>
+        </header>
+
+        <h2>Introduction</h2>
+        <p>Welcome to AMRAPP. Your privacy is critically important to us. This Privacy Policy explains how AMRAPP collects, uses, stores, and protects your information when you use our mobile application.</p>
+
+        <div class="highlight">
+            <strong>Privacy-First Commitment:</strong> AMRAPP is built with privacy at its core. All your workout data stays on YOUR device. We don't have servers, we don't collect analytics, and we don't track you.
+        </div>
+
+        <h2>Information We Collect</h2>
+
+        <h3>1. Data You Provide</h3>
+        <p><strong>Workout Data</strong> (stored locally on your device):</p>
+        <ul>
+            <li>Exercise names, sets, reps, weights, times, distances</li>
+            <li>Workout dates and timestamps</li>
+            <li>Custom exercises you create</li>
+            <li>Workout routines you build</li>
+            <li>Personal records (PRs) and achievements</li>
+        </ul>
+
+        <p><strong>Profile Information</strong> (optional, stored locally):</p>
+        <ul>
+            <li>Display name (default: "GymGoer")</li>
+            <li>Body weight, Height, Age</li>
+            <li>Max heart rate (optional, for accurate training zones)</li>
+            <li>Profile picture (if you choose to add one)</li>
+        </ul>
+
+        <h3>2. Health & Fitness Data</h3>
+        <p><strong>Heart Rate Monitoring:</strong></p>
+        <ul>
+            <li>Live heart rate data from Bluetooth Low Energy (BLE) heart rate monitors</li>
+            <li>Heart rate zone calculations</li>
+            <li>Training Stress Scores</li>
+        </ul>
+        <p><strong>Important:</strong> All health data is stored locally on your device. We never transmit heart rate data to external servers.</p>
+
+        <h3>3. Bluetooth Data</h3>
+        <p><strong>Heart Rate Monitors:</strong></p>
+        <ul>
+            <li>BLE device names and identifiers (e.g., "Polar H10")</li>
+            <li>Connection status and battery level</li>
+            <li>Heart rate measurements</li>
+        </ul>
+        <p><strong>Important:</strong> Bluetooth is NOT used for location tracking. We set the <code>neverForLocation</code> flag to prevent Bluetooth-based location tracking.</p>
+
+        <h3>4. Media Session Data</h3>
+        <p><strong>Music Controls</strong> (read-only):</p>
+        <ul>
+            <li>Currently playing song title, artist name, album artwork</li>
+            <li>Playback state (playing/paused)</li>
+        </ul>
+        <p><strong>Important:</strong> We ONLY access the MediaSession API for music metadata. We do NOT read your notifications.</p>
+
+        <h2>What We DON'T Collect</h2>
+        <ul>
+            <li class="no-collect">No account credentials (no login system)</li>
+            <li class="no-collect">No email addresses or phone numbers</li>
+            <li class="no-collect">No payment information</li>
+            <li class="no-collect">No analytics or usage tracking</li>
+            <li class="no-collect">No advertising identifiers</li>
+            <li class="no-collect">No location data</li>
+            <li class="no-collect">No browsing history or web data</li>
+        </ul>
+
+        <h2>How We Use Your Information</h2>
+
+        <h3>Local Storage Only</h3>
+        <p>All workout data, health data, and profile information is stored exclusively in a local Hive database on your device. This data never leaves your device except when:</p>
+        <ol>
+            <li><strong>You choose to export it</strong> (Backup Data feature)</li>
+            <li><strong>You share routines</strong> with friends (via device sharing)</li>
+        </ol>
+
+        <h3>No Cloud Sync</h3>
+        <p>AMRAPP does not have cloud servers. Your data is not automatically backed up or synced. You are responsible for exporting backups if you want to preserve your data.</p>
+
+        <h2>Third-Party Services</h2>
+        <p>AMRAPP uses Flutter plugins that operate locally without network access. <strong>No third-party analytics or advertising</strong> services are integrated.</p>
+
+        <h2>Data Storage & Security</h2>
+        <p>All data is stored in your app's private storage directory, protected by your device's operating system encryption.</p>
+        <ul>
+            <li><strong>Android:</strong> <code>/data/data/net.AMRAPP.app/</code></li>
+            <li><strong>iOS:</strong> App's sandboxed container</li>
+        </ul>
+
+        <h2>Your Rights & Choices</h2>
+        <ul>
+            <li><strong>Data Access:</strong> View all workout data in the app (History screen)</li>
+            <li><strong>Data Deletion:</strong> Delete individual workouts or uninstall the app</li>
+            <li><strong>Data Portability:</strong> Export all data as JSON via Settings</li>
+            <li><strong>Permissions:</strong> Manage Bluetooth, Notifications in device settings</li>
+        </ul>
+
+        <h2>Children's Privacy</h2>
+        <p>AMRAPP is intended for users aged <strong>13 and older</strong> (16+ in the European Union). We do not knowingly collect personal information from children under 13.</p>
+
+        <h2>GDPR Compliance (EU Users)</h2>
+        <p>EU users have rights including: Access, Rectification, Erasure, Data Portability, and Withdrawal of Consent. Data does not leave your device except for user-initiated sharing.</p>
+
+        <h2>CCPA Compliance (California Users)</h2>
+        <p>California users have rights to Know, Delete, and Opt-Out of Sale. <strong>We do NOT sell your personal information.</strong></p>
+
+        <h2>Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Material changes will update the "Last Updated" date. Continued use constitutes acceptance.</p>
+
+        <h2>Contact Us</h2>
+        <p>If you have questions about this Privacy Policy, please contact us:</p>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:support@amrapp.net">support@amrapp.net</a></li>
+        </ul>
+
+        <div class="highlight">
+            <h3>AMRAPP's Privacy Promise</h3>
+            <ul>
+                <li class="yes-collect">All data stays on YOUR device</li>
+                <li class="yes-collect">No accounts, no login, no passwords</li>
+                <li class="yes-collect">No analytics or tracking</li>
+                <li class="yes-collect">No advertising</li>
+                <li class="yes-collect">No data sales</li>
+                <li class="yes-collect">You control all exports and sharing</li>
+            </ul>
+        </div>
+
+        <footer>
+            <p><strong>AMRAPP</strong> - Track YOUR fitness, YOUR way.</p>
+            <p><a href="terms.html">Terms of Service</a> | <a href="index.html">Home</a></p>
+        </footer>
+    </div>
+</body>
+</html>
